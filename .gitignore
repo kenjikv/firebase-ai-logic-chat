@@ -1,0 +1,48 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+macos/Flutter/Flutter.podspec
+
+# Generated files
+generated_plugin_registrant.dart
+
+# Android
+**/android/**/local.properties
+**/android/**/key.properties
+**/android/**/app/*.keystore
+**/android/**/app/*.jks
+
+# iOS
+**/ios/Pods/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+**/macos/Runner/GeneratedPluginRegistrant.swift
+
+# Web
+**/web/.dart_tool/
+
+# VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Others
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
